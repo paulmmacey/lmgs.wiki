@@ -4,7 +4,7 @@
 "cspm_lmgs.m" is a MATLAB mfile that implements LMGS detrending, within SPM software. The function uses SPM utilities to read and write nifti files, so SPM must be on the path. Starting SPM adds those utilities to the path. 
 
 Batch and interactive modes are available. 
-To run in interactive mode, start SPM, go to the folder with cspm_lmgs.m is location (or save that file in the spm folder), and run:
+To run in interactive mode, start SPM, go to the folder with cspm_lmgs.m is located (or save that file in the spm folder), and run:
 cspm_lmgs
 See help cspm_lmgs for batch usage.
 
