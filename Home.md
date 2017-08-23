@@ -5,7 +5,7 @@
 
 Batch and interactive modes are available. 
 To run in interactive mode, start SPM, go to the folder with cspm_lmgs.m is location (or save that file in the spm folder), and run:
->>cspm_lmgs
+\>\>cspm_lmgs
 See help cspm_lmgs for batch usage.
 
 ##Reference
