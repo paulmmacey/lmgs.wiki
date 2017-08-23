@@ -1,4 +1,4 @@
-#LMGS Help
+# LMGS Help
 
 ##How to run
 "cspm_lmgs.m" is a MATLAB mfile that implements LMGS detrending, within SPM software. The function uses SPM utilities to read and write nifti files, so SPM must be on the path. Starting SPM adds those utilities to the path. 
